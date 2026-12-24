@@ -1,0 +1,1 @@
+# loggrep has zero hard dependencies and runs on the Python standard library.
