@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "loggrep"
+version = "0.1.0"
+description = "Offline log filter that surfaces the lines that matter, grouped by level and keyword."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+keywords = ["logs", "grep", "cli", "offline", "debugging", "devops"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: System :: Logging",
+]
+dependencies = []
+
+[project.scripts]
+loggrep = "loggrep.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
